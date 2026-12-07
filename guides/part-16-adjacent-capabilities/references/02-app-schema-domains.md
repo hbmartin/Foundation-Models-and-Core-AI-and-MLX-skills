@@ -23,6 +23,14 @@ and a 🔴 GAP box where we could not.
 > not captured the 27.3 SDK/runtime, and the announcement does not establish final contracts or
 > availability. [Official announcement](https://developer.apple.com/news/?id=gdk2umrf).
 
+> ✅ **Apple release notes — 27.3 beta 3, 2026-11-30.** Apple lists a Video schema domain for
+> Siri AI integrations on tvOS, iOS, macOS, and visionOS. The iOS and iPadOS release notes also
+> report a fix for Siri AI displaying entities before asking the user to unlock when the entity
+> or one of its properties requires unlock through `authenticationPolicy`. These are beta
+> release-note claims. The declarations and runtime behavior still need verification against
+> the 27.3 SDK and runtimes. [iOS and iPadOS beta 3 release notes](https://developer.apple.com/documentation/ios-ipados-release-notes/ios-ipados-27_3-release-notes)
+> · [macOS beta 3 release notes](https://developer.apple.com/documentation/macos-release-notes/macos-27_3-release-notes).
+
 **SDK-interface pass, 2026-07-29.** Everything above was re-checked against the SDK module
 interfaces in `notes/sdk-interfaces/` — `AppIntents-26.5-macos.swiftinterface` and, from the real
 macOS 27.0 SDK in Xcode 27 beta, `AppIntents-27.0-macos.swiftinterface` (16,826 lines). Claims

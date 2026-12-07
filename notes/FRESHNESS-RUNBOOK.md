@@ -16,7 +16,7 @@ when a scheduler invokes a command. Keep reports, logs, `.xcresult` bundles, and
 there; `/tmp` is only for disposable intermediates that will never be linked from a task.
 
 <!-- current-state:runbook:start -->
-> **Current trigger, generated 2026-11-01:** Installed macOS build 26A434 differs from observed build 26B123. The installed topology is macOS 27.0.1 build `26A434`, Xcode 27.2 build `27B52`, and the newest installed iOS Simulator runtime is `24A5408d`. Use the topology-keyed baselines in `probes/README.md`; counts are not universal.
+> **Current trigger, generated 2026-12-07:** Installed Xcode build 27B52 differs from observed build 27C5035i. Installed macOS build 26B131 differs from observed build 26C5056a. The installed topology is macOS 27.2.1 build `26B131`, Xcode 27.2 build `27B52`, and the newest installed iOS Simulator runtime is `24A5408d`. Use the topology-keyed baselines in `probes/README.md`; counts are not universal.
 <!-- current-state:runbook:end -->
 
 ---
