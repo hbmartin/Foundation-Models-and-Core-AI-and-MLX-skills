@@ -5,12 +5,17 @@ Start here for current project state and maintained instructions. Stable release
 ## Current snapshot
 
 <!-- current-state:notes:start -->
-**As of 2026-11-01**, the corpus has 60 reference guides in 17 parts, 1831 classified callouts (1469 concrete silent failures), 1200 indexed symbols, and 10 generated skills.
+**As of 2026-12-07**, the corpus has 60 reference guides in 17 parts, 1831 classified callouts (1469 concrete silent failures), 1202 indexed symbols, and 10 generated skills.
 
 Snippet verification covers 1327 fences: 478 `ILLUSTRATIVE`, 2 `MIGRATION-PROVEN`, 661 `PRELUDE-NEEDED`, 184 `VERIFIED`, 2 `XFAIL-PROVEN`. Blocker: SDK-26 targets unavailable. Available SDK-27 targets checked 2026-11-01; 5 unchanged SDK-26 target verdicts retain historical provenance.
 
-Installed: macOS 27.0.1 (26A434), Xcode 27.2 (27B52), and `fm` at `/usr/bin/fm` (no independent version; macOS build 26A434). Latest observed: Xcode 27.2 (27B52), iOS 27.2 (24B119), and macOS 27.2 (26B123); SDK and runtime versions are recorded separately in the manifest, and `fm` has no independent version surface. Generated outputs: currentStateBlocks=current (2026-11-01), indexes=current (2026-11-01), skills=current (2026-11-01). Installed macOS build 26A434 differs from observed build 26B123.
+Installed: macOS 27.2.1 (26B131), Xcode 27.2 (27B52), and `fm` at `/usr/bin/fm` (no independent version; macOS build 26B131). Latest observed: Xcode 27.3 beta 2 (27C5035i), iOS 27.3 beta 3 (24C5058a), and macOS 27.3 beta 3 (26C5056a); SDK and runtime versions are recorded separately in the manifest, and `fm` has no independent version surface. Generated outputs: currentStateBlocks=current (2026-12-07), indexes=current (2026-12-07), skills=current (2026-12-07). Installed Xcode build 27B52 differs from observed build 27C5035i. Installed macOS build 26B131 differs from observed build 26C5056a.
 <!-- current-state:notes:end -->
+
+Apple listed two public iOS 27.2.1 builds on 2026-11-09:
+[`24B156`](https://developer.apple.com/news/releases/release-20261109b/) and
+[`24B91034`](https://developer.apple.com/news/releases/release-20261109a/).
+Identify the device build when recording a runtime result for this release.
 
 Historical evidence and open writing work remain in the dated notes and
 [`FOLLOWUP-BACKLOG.md`](FOLLOWUP-BACKLOG.md). Machine-readable state lives in

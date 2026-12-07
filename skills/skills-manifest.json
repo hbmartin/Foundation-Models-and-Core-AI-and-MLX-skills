@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "generated": "2026-11-21",
+  "generated": "2026-12-07",
   "repository": {
     "url": "https://github.com/hbmartin/Foundation-Models-and-Core-AI-and-MLX-skills",
     "branch": "main"
@@ -9,7 +9,7 @@
   "file_count": 121,
   "files": {
     ".generated-by-build-skills": "5c0ade55f143712122d30f0eb3a8f37fa593fc0bb161bd68c87e72ab4616ff4c",
-    "README.md": "1fb314cad062f65e218b116ee9e2d4c73650048b2a37cb5a75e4d904ee229f13",
+    "README.md": "0af40d6e30a4a58d92f861118e98924fc40e12a0d9028afe570d55a2a986af32",
     "apple-ai-evaluations/SKILL.md": "8547ed78f638a84ad9a2b06f8f6c9199446792150a97b7ad600f6b63d1c1e87b",
     "apple-ai-evaluations/agents/openai.yaml": "3d50da7c0ea0fc7378a5ced991e15d9e06e72638048a58d31a660a8df4a85ccc",
     "apple-ai-evaluations/evals/eval_queries.json": "347a5ad8a564a44cc4a543101a9fb41d151b94284b4f881a0f2473ad7aa3c0c9",
@@ -43,7 +43,7 @@
     "apple-app-intents/evals/eval_queries.json": "700dedafc4677f5b80d348ecc9a91d3b8e1685320d5baf0a2e12c38e292690c3",
     "apple-app-intents/references/CONVENTIONS.md": "46accad65e432ba96cf61904b831e3725034e8d042efc2ce9609f3490cfa9079",
     "apple-app-intents/references/part-16-adjacent-capabilities/README.md": "01055735b1cc0ff15a346ad936080326a9293efad0f317371495540b12b1731c",
-    "apple-app-intents/references/part-16-adjacent-capabilities/references/02-app-schema-domains.md": "cb6a1ed0d9cdeeadb91304abef4b2365e181e07b6af7262cc6afb79064fd2008",
+    "apple-app-intents/references/part-16-adjacent-capabilities/references/02-app-schema-domains.md": "560ddc2a4590280772de78514d514f4cdbddcfb328312781edd018b3c0ce383b",
     "apple-app-intents/references/part-16-adjacent-capabilities/references/03-onscreen-awareness.md": "3cef0871754b399b2e9cf52c6ea8b30f242ba996b23b422e504a4d3eb6c2f827",
     "apple-app-intents/references/part-16-adjacent-capabilities/references/04-entities-spotlight-and-foundation-models.md": "2af8e9a2e66927f2b7b456b08abe38eca12469e94faaf8f3e9065d9874757c73",
     "apple-core-ai/SKILL.md": "15d4a8e5272c07c346240192efa3a1ffd492f6426265880a7c5a6349bf40a6b7",
@@ -77,7 +77,7 @@
     "apple-foundation-models/references/part-02-foundation-models-everyday-api/references/02-guided-generation-and-streaming.md": "c31a47078549ec35f85d6fbabb91ac575b29b7b14758ac8099d43eaa75b6a605",
     "apple-foundation-models/references/part-02-foundation-models-everyday-api/references/03-tools-and-tool-calling.md": "f8a588ad56d166c9e5ff6566f95f14f4c62682777c9bf50925e96152ed352e21",
     "apple-foundation-models/references/part-02-foundation-models-everyday-api/references/04-spotlight-rag-and-system-tools.md": "607d0b6ba877bebf21c72550f33f0a909f9f4039747032bb1fa48be477ab4888",
-    "apple-foundation-models/references/part-02-foundation-models-everyday-api/references/05-image-input-and-attachments.md": "cef5f519bd60597856d2cf0b5a11bc9082b1929ceb6445bb07e75c8b077b7967",
+    "apple-foundation-models/references/part-02-foundation-models-everyday-api/references/05-image-input-and-attachments.md": "c960a5b22f857fc7d6cf4106834c8899e465412b3a80f0e02fff862c347fa479",
     "apple-foundation-models/references/part-02-foundation-models-everyday-api/references/06-availability-errors-and-guardrails.md": "29f316cda2b7187a908ae38f2f4aef438d2c73c7f0a6a896401d0048f7397963",
     "apple-foundation-models/references/part-03-context-profiles-agentic/README.md": "47bede17ce3cb7258f26a14a3237fe6217be1efa87e39bb1957b3d848d72b496",
     "apple-foundation-models/references/part-03-context-profiles-agentic/references/01-context-window-and-kv-cache.md": "994fa17c1d06b7af9d4b9596ea718abcec6df72ec7304216e3caff50d0a8f3e0",

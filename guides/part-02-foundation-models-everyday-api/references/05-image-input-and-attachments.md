@@ -800,6 +800,10 @@ Two caveats on the recommended form, both worth knowing before you build on it:
 
 - **Stable and unique.** Apple's advice: *"Assign stable labels across sessions to enable
   `ImageReference` linking in structured outputs."*
+  Apple also documents that [`resolved(in:)`](https://developer.apple.com/documentation/foundationmodels/imagereference/resolved(in:))
+  returns the image from the latest transcript entry when multiple attachments share a label. Use
+  a different label for each distinct image in the retained history so a new attachment cannot
+  silently redirect an existing reference.
 - **App-generated, not user-facing.** Origami uses `"Photo_" + first six characters of a UUID`. Do
   not use the filename — two photos named `IMG_1234.jpg` will collide.
 - **Short.** The label is text in the prompt; it costs tokens on every turn it survives in the

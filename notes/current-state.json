@@ -1,29 +1,29 @@
 {
-  "asOf": "2026-11-01",
+  "asOf": "2026-12-07",
   "corpus": {
     "callouts": {
       "concreteSilentFailures": 1469,
       "total": 1831
     },
-    "externalLinks": 199,
+    "externalLinks": 205,
     "generatedSkills": 10,
     "guideMarkdownFiles": 82,
     "parts": 17,
     "referenceGuides": 60,
-    "symbols": 1200
+    "symbols": 1202
   },
   "environment": {
     "installed": {
       "fm": {
-        "build": "26A434",
+        "build": "26B131",
         "exception": "fm has no independent --version option; provenance is the owning macOS build.",
         "path": "/usr/bin/fm",
         "version": null
       },
       "os": {
-        "build": "26A434",
+        "build": "26B131",
         "name": "macOS",
-        "version": "27.0.1"
+        "version": "27.2.1"
       },
       "sdks": {
         "iphoneos": {
@@ -60,23 +60,23 @@
     },
     "latestObserved": {
       "fm": {
-        "build": "26B123",
-        "exception": "fm has no independent --version option; the latest observation is bounded by the owning macOS release.",
-        "released": "2026-10-26",
-        "sourceUrl": "https://developer.apple.com/news/releases/",
+        "build": "26B131",
+        "exception": "fm has no independent --version option; help was observed on the installed stable macOS build.",
+        "released": "2026-11-09",
+        "sourceUrl": "https://developer.apple.com/news/releases/release-20261109d/",
         "version": null
       },
       "ios": {
-        "build": "24B119",
-        "released": "2026-10-26",
-        "sourceUrl": "https://developer.apple.com/news/releases/",
-        "version": "27.2"
+        "build": "24C5058a",
+        "released": "2026-11-30",
+        "sourceUrl": "https://developer.apple.com/news/releases/release-20261130f/",
+        "version": "27.3 beta 3"
       },
       "macos": {
-        "build": "26B123",
-        "released": "2026-10-26",
-        "sourceUrl": "https://developer.apple.com/news/releases/",
-        "version": "27.2"
+        "build": "26C5056a",
+        "released": "2026-11-30",
+        "sourceUrl": "https://developer.apple.com/news/releases/release-20261130d/",
+        "version": "27.3 beta 3"
       },
       "sdks": {
         "iphoneos": {
@@ -96,33 +96,34 @@
       },
       "simulatorRuntimes": [],
       "xcode": {
-        "build": "27B52",
-        "released": "2026-10-29",
-        "sourceUrl": "https://developer.apple.com/news/releases/",
-        "version": "27.2"
+        "build": "27C5035i",
+        "released": "2026-11-16",
+        "sourceUrl": "https://developer.apple.com/news/releases/release-20261116g/",
+        "version": "27.3 beta 2"
       }
     }
   },
   "generatedOutputs": {
     "currentStateBlocks": {
       "checkCommand": "./scripts/current-state.py render --check",
-      "checkedAt": "2026-11-01",
+      "checkedAt": "2026-12-07",
       "status": "current"
     },
     "indexes": {
       "checkCommand": "python3 -m unittest scripts.tests.test_repository_indexes.RepositoryIndexTests.test_committed_indexes_match_clean_generation_and_links",
-      "checkedAt": "2026-11-01",
+      "checkedAt": "2026-12-07",
       "status": "current"
     },
     "skills": {
       "checkCommand": "python3 -m unittest scripts.tests.test_skills.CommittedSkillsTests.test_committed_skills_match_clean_generation",
-      "checkedAt": "2026-11-01",
+      "checkedAt": "2026-12-07",
       "status": "current"
     }
   },
   "pendingEvent": {
     "reasons": [
-      "Installed macOS build 26A434 differs from observed build 26B123."
+      "Installed Xcode build 27B52 differs from observed build 27C5035i.",
+      "Installed macOS build 26B131 differs from observed build 26C5056a."
     ],
     "value": true
   },
@@ -149,9 +150,9 @@
       "exceptions": "Default bounded lane. Model-backed opt-ins, PCC and interactive Instruments excluded. Context size was not freshly measured; no prior default is carried into this topology.",
       "failures": 0,
       "hostingMode": "tool-hosted",
-      "observedAt": "2026-10-30",
-      "osBuild": "26A434",
-      "osVersion": "27.0.1",
+      "observedAt": "2026-12-07",
+      "osBuild": "26B131",
+      "osVersion": "27.2.1",
       "platform": "macOS",
       "skipped": 26,
       "tests": 51,
@@ -209,25 +210,25 @@
   "schemaVersion": 1,
   "stableReleases": [
     {
-      "checkedAt": "2026-10-30",
+      "checkedAt": "2026-12-07",
       "component": "Xcode",
       "released": "2026-10-29",
       "sourceUrl": "https://developer.apple.com/news/releases/",
       "version": "27.2"
     },
     {
-      "checkedAt": "2026-10-30",
+      "checkedAt": "2026-12-07",
       "component": "iOS",
-      "released": "2026-10-26",
+      "released": "2026-11-09",
       "sourceUrl": "https://developer.apple.com/news/releases/",
-      "version": "27.2"
+      "version": "27.2.1"
     },
     {
-      "checkedAt": "2026-10-30",
+      "checkedAt": "2026-12-07",
       "component": "macOS",
-      "released": "2026-10-26",
-      "sourceUrl": "https://developer.apple.com/news/releases/",
-      "version": "27.2"
+      "released": "2026-11-09",
+      "sourceUrl": "https://developer.apple.com/news/releases/release-20261109d/",
+      "version": "27.2.1"
     },
     {
       "checkedAt": "2026-10-07",
